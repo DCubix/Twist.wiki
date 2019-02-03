@@ -11,6 +11,7 @@ Here you can set the BPM and Bars (for the sequencer and other time-based nodes)
 > The Play/Stop button is a safety measure to prevent you from going insane from the possible noises this program can produce, you can **Play** or **Stop** the node graph execution.
 
 ## Node Graph
+This is your main workspace.
 ![](https://i.postimg.cc/NfCF1sx2/Screenshot-5.png)
 
 ## Controls
