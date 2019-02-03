@@ -14,6 +14,15 @@ Here you can set the BPM and Bars (for the sequencer and other time-based nodes)
 This is your main workspace.
 ![](https://i.postimg.cc/NfCF1sx2/Screenshot-5.png)
 
+## Recording Panel
+You can record and save your creations here. Just set a desired duration (up to 60 seconds) and press record.
+![](https://i.postimg.cc/rstnQFry/Rec.png)
+
+## Sample Library
+(Access it through Edit > Sample Library)
+This is where you load your audio samples for use in the Sampler node.
+![](https://i.postimg.cc/Vvny5F4F/Screenshot-6.png)
+
 ## Controls
 
 - `LMB`: Select/De-select nodes
