@@ -21,6 +21,7 @@ You can record and save your creations here. Just set a desired duration (up to 
 ## Sample Library
 (Access it through Edit > Sample Library)
 This is where you load your audio samples for use in the Sampler node.
+
 ![](https://i.postimg.cc/Vvny5F4F/Screenshot-6.png)
 
 ## Controls
