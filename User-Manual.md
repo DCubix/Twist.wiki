@@ -19,8 +19,7 @@ You can record and save your creations here. Just set a desired duration (up to 
 ![](https://i.postimg.cc/rstnQFry/Rec.png)
 
 ## Sample Library
-(Access it through Edit > Sample Library)
-This is where you load your audio samples for use in the Sampler node.
+(Access it through Edit > Sample Library) This is where you load your audio samples for the Sampler node.
 
 ![](https://i.postimg.cc/Vvny5F4F/Screenshot-6.png)
 
